@@ -1,0 +1,1 @@
+This project uses an inheritance style called "Parasitic Inheritance" described by Douglas Crockford ([inheritance](http://www.crockford.com/javascript/inheritance.html)).
